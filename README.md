@@ -6,15 +6,19 @@ Proyecto de aficionados, sin relación con Olipa Games. *The Black Grimoire: Cur
 
 ## Descarga
 
-**[CursebreakerES-v1.0.zip](https://github.com/Cayupi/cursebreaker-es/releases/latest/download/CursebreakerES-v1.0.zip)** · Español neutro · Para la versión **1.5** del juego en Steam.
+**[CursebreakerES-v1.1.zip](https://github.com/Cayupi/cursebreaker-es/releases/latest/download/CursebreakerES-v1.1.zip)** · Español neutro · Para la versión **1.5** del juego en Steam.
 
-Traduce diálogos, respuestas, misiones, objetos, rasgos, habilidades, logros, menús e interacciones. Pueden quedar textos en inglés, sobre todo en imágenes.
+Traduce diálogos, respuestas, cinemáticas, misiones, objetos, rasgos, habilidades, logros, menús e interacciones. Pueden quedar textos en inglés, sobre todo en imágenes.
+
+**Novedades de la 1.1:** traduce las cinemáticas, que en la 1.0 salían en inglés, y mejora algunas frases.
 
 ## Instalar
 
 1. Cierra el juego.
 2. Descomprime el `.zip` en cualquier carpeta.
 3. Haz doble clic en `Instalar.bat`.
+
+Si ya tienes la 1.0, instala la 1.1 encima: no hace falta desinstalar antes.
 
 Si no encuentra el juego, abre PowerShell en esa carpeta:
 
